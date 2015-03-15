@@ -5,7 +5,7 @@ The main application window is characterized by the following three areas:
 
 1. on the top of the form there is the application menus area;
 1. under the application menus area there is the constraints view area, showing the constraints already inserted;
-1. under the constraints view area there is the targets view area, showing the targets already inserted;
+1. under the constraints view area there is the targets view area, showing the targets already inserted.
 
 ## Menus
 The application menus area is characterized by the following structure:
