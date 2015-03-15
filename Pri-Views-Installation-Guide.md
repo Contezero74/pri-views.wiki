@@ -20,10 +20,10 @@ After the correct installation of the tool, the reader has to open the OS shell,
     * cpp: the directory containing the C++ application source code. The directory is a MS Visual Studio 2005 project, but there is also a Unix like makefile in subdirectory esorics09;
     * java: the directory containing the Java application source code. The directory is an Eclipse project.
 
-# MS Windows
+## MS Windows
 To start the tool under MS Windows, the reader has to double-click on the run.bat icon included in the installation directory. Alternatively, the reader can open the Windows shell, go to the installation directory, and input the command run.bat .
 
-# Other Operating Systems
+## Other Operating Systems
 To use the tool under other OSs, the reader has to compile the C++ application for the specific OS. In the following, we provide the steps needed under Unix like OSs:
 
 1. open the OS shell and go to the installation directory;
