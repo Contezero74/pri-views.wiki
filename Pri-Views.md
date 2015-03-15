@@ -7,6 +7,6 @@ Pri-Views project comes within the European project [PrimeLife](https://code.goo
 
 This prototype is based on the research presented in the paper:
 
-V. Ciriani, S. De Capitani di Vimercati, S. Foresti, S. Jajodia, S. Paraboschi, and P. Samarati, [Keep a Few: Outsourcing Data while Maintaining Confidentiality](http://spdp.dti.unimi.it/papers/esorics09.pdf)  [http://spdp.dti.unimi.it/papers/esorics09.pdf Keep a Few: Outsourcing Data while Maintaining Confidentiality], in Proc. of the 14th European Symposium On Research In Computer Security (ESORICS 2009), Saint Malo, France, September 21-25, 2009
+V. Ciriani, S. De Capitani di Vimercati, S. Foresti, S. Jajodia, S. Paraboschi, and P. Samarati, [Keep a Few: Outsourcing Data while Maintaining Confidentiality](http://spdp.dti.unimi.it/papers/esorics09.pdf), in Proc. of the 14th European Symposium On Research In Computer Security (ESORICS 2009), Saint Malo, France, September 21-25, 2009
 
 a joint work of the universities of Bergamo (Università degli Studi di Bergamo - Dipartimento di Ingegneria dell'Informazione e Metodi Matematici) and Milano (Università degli Studi di Milano - Dipartimento di Tecnologie dell'Informazione).
