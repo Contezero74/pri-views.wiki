@@ -1,7 +1,7 @@
 #summary The table of contents of this wiki
 
-  * [PriViewsIntroduction What is Pri-Views]
+* [[Introduction|Pri-Views-Introduction]]
     * [PriViewInstall Installation Guide]
     * [PriViewGUI User Interface]
     * [PriViewExample A simple demonstration]
-  * [PrimeLife The PrimeLife Project]
+* [PrimeLife The PrimeLife Project]
